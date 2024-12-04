@@ -7,7 +7,7 @@
 
 ## 1) Take photos
 * Take photo of each rat from the neck to the top of the tail 
-* Crop the photo so it's square 
+* Crop the photo so it's square and the markings are as vertical as possible
 * Upload photos from phone -> drop box 
 
 ## 2) Transfer photos to computer
@@ -19,4 +19,4 @@
 * Access the rig in AnyDesk, and open the Akrami Y: Drive containing the photos 
 * Copy the corresponding photo for that rig and paste it into C:Drive -> Rig Params -> Rat Photos 
 * Rename the photo to include the SessionNumber_AnimalID (e.g 1_EC18)
-* Check that the photo has uploaded correctly by opening the mouse icon app on the rig computer
+* Check that the photo has uploaded correctly by closing and reopening the mouse icon app on the rig computer
