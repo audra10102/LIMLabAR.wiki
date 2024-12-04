@@ -1,4 +1,4 @@
-# Surgical DOPs
+# License Information
 
 ## How can you access your surgical license?
  - Accessible via ASPeL, by clicking on the personal license number and downloading license as PDF. Surgical license falls under PILC category 
